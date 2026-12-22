@@ -334,7 +334,7 @@ export function App() {
           aria-label="Advertisement"
           className="mb-12 w-full h-[90px] sm:h-[100px] rounded-xl border border-dashed border-slate-300/90 bg-slate-100/60 flex items-center justify-center"
         >
-          <span className="text-xs font-medium text-slate-400 tracking-wide">Ad Space</span>
+          <span className="text-xs font-medium text-slate-400 tracking-wide"></span>
         </aside>
 
         {/* Dynamic SEO Guide, Official Dimension Table & Exam-Specific FAQs */}
