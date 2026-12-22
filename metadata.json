@@ -1,0 +1,8 @@
+{
+  "name": "ExamPhotoKit",
+  "description": "Instant Indian exam photo and signature resizer for SSC, UPSC, IBPS, RRB, WBPSC, PAN Card, and NTA — 100% private in-browser processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
