@@ -97,7 +97,7 @@ export const Footer: React.FC<FooterProps> = ({ exams, selectedExamId, onSelectE
               {modal === 'contact' && (
                 <p>
                   For support, bug reports, or new exam preset requests, email us at{' '}
-                  <strong className="text-slate-900">support@examphotokit.in</strong>. Note: We are an
+                  <strong className="text-slate-900">techyzeuxfounder@gmail.com</strong>. Note: We are an
                   independent utility tool and are not affiliated with any government exam board.
                 </p>
               )}
