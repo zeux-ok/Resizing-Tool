@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://examphotokit.vercel.app/sitemap.xml
+Sitemap: https://studentexamkit.examphotokit.workers.dev/sitemap.xml
+
