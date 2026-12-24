@@ -642,60 +642,121 @@ export const EXAM_PRESETS: ExamPreset[] = [
       },
     ],
   },
-    {
+  {
     id: 'crpf',
     slug: 'crpf',
-    name: 'CRPF Recruitment 2027',
     shortName: 'CRPF',
-    badge: 'Trending • Constable & SI',
-    photoSpecs: {
-      widthPx: 350,
-      heightPx: 450,
-      minKb: 20,
-      maxKb: 50,
+    name: 'CRPF Recruitment (Constable, SI, HC)',
+    fullName: 'Central Reserve Police Force (CRPF Constable, Head Constable & SI)',
+    category: 'Central Government',
+    portalName: 'CRPF Recruitment Portal',
+    searchKeywords: ['crpf', 'crpf constable', 'crpf tradesman', 'crpf photo size', 'paramilitary'],
+    photo: {
+      width: 350,
+      height: 450,
+      physicalLabel: '3.5 cm × 4.5 cm (350×450 px)',
+      minKB: 20,
+      maxKB: 50,
       dpi: 200,
-      bgColor: '#FFFFFF',
-      notes: 'Recent passport photo against a light/white background (20KB–50KB, JPG).'
+      format: 'JPG',
+      note: 'Recent passport photo (350 × 450 px at 200 DPI), plain light/white background, strictly 20 KB to 50 KB in JPG.',
     },
-    signatureSpecs: {
-      widthPx: 300,
-      heightPx: 120,
-      minKb: 10,
-      maxKb: 20,
+    signature: {
+      width: 300,
+      height: 120,
+      physicalLabel: '3.0 cm × 1.2 cm (300×120 px)',
+      minKB: 10,
+      maxKB: 20,
       dpi: 200,
-      bgColor: '#FFFFFF',
-      notes: 'Signature in black or blue ink on white paper (10KB–20KB, JPG).'
+      format: 'JPG',
+      note: 'Signature in black or blue ink on white paper (300 × 120 px), strictly 10 KB to 20 KB in JPG.',
     },
-    seoTitle: 'CRPF Photo & Signature Resizer 2027 (20KB–50KB) – ExamPhotoKit',
-    seoDescription: 'Resize photo (20KB–50KB) and signature (10KB–20KB) for CRPF Constable, HC Ministerial & SI 2027 recruitment forms online free.'
+    dopRecommended: false,
+    seoTitle: 'CRPF Photo & Signature Resizer 2027 (20KB–50KB) - ExamPhotoKit',
+    seoDescription:
+      'Resize CRPF Constable, Tradesman, Head Constable & SI photo (20KB–50KB) and signature (10KB–20KB) online free with exact dimensions.',
+    guideHeading: 'CRPF Recruitment Photo & Signature Resize Guide 2027',
+    guideParagraphs: [
+      'Applying for Central Reserve Police Force (CRPF) Constable, Head Constable Ministerial, or Sub-Inspector posts requires uploading a recent passport photograph between 20 KB and 50 KB and a scanned signature between 10 KB and 20 KB.',
+      'ExamPhotoKit formats your photo to 350 × 450 px and signature to 300 × 120 px directly inside your browser with zero server uploads, preventing portal rejection errors.',
+    ],
+    stepByStep: [
+      'Select CRPF Recruitment to set Photo to 350 × 450 px (20–50 KB) and Signature to 300 × 120 px (10–20 KB).',
+      'Upload your recent colour passport photo and center your face inside the frame.',
+      'Upload your black-ink signature on plain white paper and toggle Clean White Paper if needed.',
+      'Verify the green Ready for CRPF Recruitment Portal badge and download both JPG files.',
+    ],
+    faqs: [
+      {
+        question: 'What is the exact photo and signature KB size for CRPF 2027 forms?',
+        answer:
+          'CRPF recruitment portals require a JPG passport photograph between 20 KB and 50 KB and a scanned signature between 10 KB and 20 KB.',
+      },
+      {
+        question: 'Can I use a selfie or dark background photo for CRPF recruitment?',
+        answer:
+          'No. CRPF requires a clear, front-facing studio-style passport photograph taken against a plain white or light background without sunglasses or caps.',
+      },
+    ],
   },
   {
     id: 'ca-foundation',
     slug: 'ca-foundation',
-    name: 'ICAI CA Foundation May 2027',
     shortName: 'CA Foundation',
-    badge: 'ICAI SSP Portal',
-    photoSpecs: {
-      widthPx: 350,
-      heightPx: 450,
-      minKb: 20,
-      maxKb: 50,
+    name: 'ICAI CA Foundation May 2027',
+    fullName: 'Institute of Chartered Accountants of India (CA Foundation, Inter & Final)',
+    category: 'Central Government',
+    portalName: 'ICAI SSP Portal',
+    searchKeywords: ['ca foundation', 'icai ssp', 'ca foundation may 2027', 'icai photo size', 'ca exam'],
+    photo: {
+      width: 350,
+      height: 450,
+      physicalLabel: '3.5 cm × 4.5 cm (350×450 px)',
+      minKB: 20,
+      maxKB: 50,
       dpi: 200,
-      bgColor: '#FFFFFF',
-      notes: 'ICAI SSP Portal requires 80% face coverage on a plain white background (20KB–50KB).'
+      format: 'JPG',
+      note: 'ICAI SSP Portal requires 80% face visibility on a plain white background, strictly 20 KB to 50 KB in JPG.',
     },
-    signatureSpecs: {
-      widthPx: 300,
-      heightPx: 120,
-      minKb: 10,
-      maxKb: 20,
+    signature: {
+      width: 300,
+      height: 120,
+      physicalLabel: '3.0 cm × 1.2 cm (300×120 px)',
+      minKB: 10,
+      maxKB: 20,
       dpi: 200,
-      bgColor: '#FFFFFF',
-      notes: 'Scanned signature on white unruled paper strictly between 10KB and 20KB.'
+      format: 'JPG',
+      note: 'Scanned signature in black ink on plain white unruled paper, strictly 10 KB to 20 KB in JPG.',
     },
+    dopRecommended: false,
     seoTitle: 'ICAI CA Foundation May 2027 Photo & Signature Resizer (20KB–50KB)',
-    seoDescription: 'Free ICAI SSP portal photo resizer (20KB–50KB) and signature resizer (10KB–20KB) for CA Foundation, Inter & Final May 2027 exams.'
+    seoDescription:
+      'Free ICAI SSP portal photo resizer (20KB–50KB) and signature resizer (10KB–20KB) for CA Foundation, Inter & Final May 2027 exams.',
+    guideHeading: 'ICAI CA Foundation May 2027 Photo & Signature Guide',
+    guideParagraphs: [
+      'Students registering on the ICAI Self Service Portal (SSP) for CA Foundation, Intermediate, or Final May 2027 exams must upload a recent colour photograph between 20 KB and 50 KB with 80% face coverage on a white background.',
+      'ExamPhotoKit automatically resizes your photograph (20–50 KB) and signature (10–20 KB) to match ICAI SSP validation rules locally in your browser.',
+    ],
+    stepByStep: [
+      'Select ICAI CA Foundation May 2027 to load 20–50 KB photo and 10–20 KB signature limits.',
+      'Upload your recent white-background passport photo and zoom so your face covers ~80% of the frame.',
+      'Upload your black-ink signature on unruled white paper and enable Clean White Paper.',
+      'Download both compliant JPG files and upload them to eservices.icai.org.',
+    ],
+    faqs: [
+      {
+        question: 'What photo and signature size does ICAI SSP Portal require for May 2027?',
+        answer:
+          'ICAI SSP requires a colour JPG photograph between 20 KB and 50 KB (with 80% face coverage on a white background) and a scanned signature between 10 KB and 20 KB.',
+      },
+      {
+        question: 'Why does the ICAI SSP portal reject my scanned signature?',
+        answer:
+          'ICAI rejects signatures on ruled paper, blurry crops, or files outside the 10 KB to 20 KB range. Use a black pen on unruled white paper and keep the file strictly under 20 KB.',
+      },
+    ],
   },
+  
   
 ];
 
