@@ -642,6 +642,61 @@ export const EXAM_PRESETS: ExamPreset[] = [
       },
     ],
   },
+    {
+    id: 'crpf',
+    slug: 'crpf',
+    name: 'CRPF Recruitment 2027',
+    shortName: 'CRPF',
+    badge: 'Trending • Constable & SI',
+    photoSpecs: {
+      widthPx: 350,
+      heightPx: 450,
+      minKb: 20,
+      maxKb: 50,
+      dpi: 200,
+      bgColor: '#FFFFFF',
+      notes: 'Recent passport photo against a light/white background (20KB–50KB, JPG).'
+    },
+    signatureSpecs: {
+      widthPx: 300,
+      heightPx: 120,
+      minKb: 10,
+      maxKb: 20,
+      dpi: 200,
+      bgColor: '#FFFFFF',
+      notes: 'Signature in black or blue ink on white paper (10KB–20KB, JPG).'
+    },
+    seoTitle: 'CRPF Photo & Signature Resizer 2027 (20KB–50KB) – ExamPhotoKit',
+    seoDescription: 'Resize photo (20KB–50KB) and signature (10KB–20KB) for CRPF Constable, HC Ministerial & SI 2027 recruitment forms online free.'
+  },
+  {
+    id: 'ca-foundation',
+    slug: 'ca-foundation',
+    name: 'ICAI CA Foundation May 2027',
+    shortName: 'CA Foundation',
+    badge: 'ICAI SSP Portal',
+    photoSpecs: {
+      widthPx: 350,
+      heightPx: 450,
+      minKb: 20,
+      maxKb: 50,
+      dpi: 200,
+      bgColor: '#FFFFFF',
+      notes: 'ICAI SSP Portal requires 80% face coverage on a plain white background (20KB–50KB).'
+    },
+    signatureSpecs: {
+      widthPx: 300,
+      heightPx: 120,
+      minKb: 10,
+      maxKb: 20,
+      dpi: 200,
+      bgColor: '#FFFFFF',
+      notes: 'Scanned signature on white unruled paper strictly between 10KB and 20KB.'
+    },
+    seoTitle: 'ICAI CA Foundation May 2027 Photo & Signature Resizer (20KB–50KB)',
+    seoDescription: 'Free ICAI SSP portal photo resizer (20KB–50KB) and signature resizer (10KB–20KB) for CA Foundation, Inter & Final May 2027 exams.'
+  },
+  
 ];
 
 export function getExamById(id: string | null | undefined): ExamPreset {
